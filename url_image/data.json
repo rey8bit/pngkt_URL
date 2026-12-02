@@ -80,7 +80,7 @@
     "type": "poster",
     "location": "Kaca AdaMeng",
     "slots": [
-      null
+      { "tenant": "Nekohime", "rentalStartDate": "2026-12-02", "rentalDuration": "event" }
     ]
   },
   {
@@ -88,7 +88,7 @@
     "type": "poster",
     "location": "Kaca AdaMeng",
     "slots": [
-     null
+     { "tenant": "Nekohime", "rentalStartDate": "2026-12-02", "rentalDuration": "event" }
     ]
   },
   {
@@ -96,7 +96,7 @@
     "type": "poster",
     "location": "Kaca Indomangan",
     "slots": [
-     null
+     { "tenant": "Nekohime", "rentalStartDate": "2026-12-02", "rentalDuration": "event" }
     ]
   },
   {
@@ -104,7 +104,7 @@
     "type": "poster",
     "location": "Kaca Indomangan",
     "slots": [
-      null
+      { "tenant": "Nekohime", "rentalStartDate": "2026-12-02", "rentalDuration": "event" }
     ]
   },
   {
@@ -112,7 +112,7 @@
     "type": "poster",
     "location": "Kaca Indomangan",
     "slots": [
-     null
+     { "tenant": "Nekohime", "rentalStartDate": "2026-12-02", "rentalDuration": "event" }
     ]
   }
 ]
