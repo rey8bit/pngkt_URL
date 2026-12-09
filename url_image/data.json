@@ -5,7 +5,7 @@
     "location": "Depan Ada Meng",
     "slots": [
       { "tenant": "Nybee", "rentalStartDate": "2026-12-01", "rentalDuration": 60 },
-      null,
+      { "tenant": "Rishua", "rentalStartDate": "2026-12-11", "rentalDuration": 60 },
       null,
       null
     ]
