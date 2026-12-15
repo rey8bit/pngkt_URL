@@ -38,8 +38,8 @@
     "location": "Atas Mobil Pickup",
     "slots": [
       { "tenant": "Nybee", "rentalStartDate": "2026-12-01", "rentalDuration": 60 },
-      { "tenant": "kiouka", "rentalStartDate": "2026-11-01", "rentalDuration": 60 },
-      { "tenant": "kiouka", "rentalStartDate": "2026-11-01", "rentalDuration": 60 },
+      { "tenant": "kiouka", "rentalStartDate": "2026-11-01", "rentalDuration": 90 },
+      { "tenant": "kiouka", "rentalStartDate": "2026-11-01", "rentalDuration": 90 },
       { "tenant": "aether (yuki)", "rentalStartDate": "2026-11-10", "rentalDuration": 60 }
     ]
   },
