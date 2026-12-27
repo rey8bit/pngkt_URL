@@ -6,7 +6,7 @@
     "slots": [
       { "tenant": "Nybee", "rentalStartDate": "2026-12-01", "rentalDuration": 60 },
       { "tenant": "Rishua", "rentalStartDate": "2026-12-11", "rentalDuration": 60 },
-      null,
+      { "tenant": "Nazel", "rentalStartDate": "2026-12-28", "rentalDuration": 30 },
       null
     ]
   },
@@ -27,7 +27,7 @@
     "location": "Atas Becak",
     "slots": [
       { "tenant": "kiouka", "rentalStartDate": "2026-12-27", "rentalDuration": 30 },
-      null,
+      { "tenant": "Nazel", "rentalStartDate": "2026-12-28", "rentalDuration": 30 },
       null,
       null
     ]
