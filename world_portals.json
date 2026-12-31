@@ -5,11 +5,21 @@
       "id": "wrld_21a2cb6d-1f0a-4d2c-b520-88c375b188b5",
       "name": "Pinggiran Kota",
       "author": "Reynaldy",
-      "category": "Hangout / Indonesia",
-      "platforms": "PC / PCVR / Quest / Android / iOS",
+      "category": "Hangout",
+      "platforms": "PC / Android / iOS",
       "capacity": "80 Pemain",
       "status": "ONLINE",
       "description": "World ini."
+    },
+    {
+      "id": "wrld_9726da15-013f-4031-b5ce-cb64d464d89f",
+      "name": "Menara Pandang",
+      "author": "GeoNFs",
+      "category": "Hangout, Tourist",
+      "platforms": "PC / Mobile",
+      "capacity": "40 Pemain",
+      "status": "BARU",
+      "description": "World yang terinspirasi dari kawasan Siring dan Menara Pandang Banjarmasin, Kalimantan Selatan. Tempat nongkrong, memancing, naik jukung dan klotok, bermain biliar, basket, atau sekadar menikmati suasana Sungai Martapura."
     },
     {
       "id": "wrld_4c3022aa-2247-4655-924a-fec5f1ada714",
@@ -19,17 +29,7 @@
       "platforms": "PC",
       "capacity": "80 Pemain",
       "status": "BARU",
-      "description": "Event"
-    },
-    {
-      "id": "wrld_contoh_slot_2",
-      "name": "Contoh World Kedua",
-      "author": "Reynaldy",
-      "category": "Chill / Mini Game",
-      "platforms": "PC / Quest / Mobile",
-      "capacity": "24 Pemain",
-      "status": "BARU",
-      "description": "Ganti ID ini dengan wrld_... asli di file world_portals.json GitHub & di PortalSlot_1 (VRCPortalMarker.roomId), lalu jalankan Tools > Market > Sync World Portal IDs."
+      "description": "Event Tutup Tahun 2026"
     }
   ]
 }
