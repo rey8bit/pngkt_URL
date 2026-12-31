@@ -2,24 +2,64 @@
   "boardTitle": "PORTAL LIST WORLD",
   "worlds": [
     {
-      "id": "wrld_21a2cb6d-1f0a-4d2c-b520-88c375b188b5",
+      "id": "wrld_aa4e2463-d4c1-460a-9a4b-ef4df1b48239",
       "name": "Pinggiran Kota",
       "author": "Reynaldy",
-      "category": "Hangout",
+      "category": "Hangout / Indonesia",
       "platforms": "PC / Android / iOS",
       "capacity": "80 Pemain",
       "status": "ONLINE",
-      "description": "World ini."
+      "description": "World hangout malam dengan area market, warnet, perumahan, kampung, dermaga mancing ala BPSR, dan jalur hiking Pegunungan Meratus."
     },
     {
       "id": "wrld_9726da15-013f-4031-b5ce-cb64d464d89f",
       "name": "Menara Pandang",
       "author": "GeoNFs",
-      "category": "Hangout, Tourist",
-      "platforms": "PC / Mobile",
+      "category": "Hangout",
+      "platforms": "PC / Android",
       "capacity": "40 Pemain",
       "status": "BARU",
       "description": "World yang terinspirasi dari kawasan Siring dan Menara Pandang Banjarmasin, Kalimantan Selatan. Tempat nongkrong, memancing, naik jukung dan klotok, bermain biliar, basket, atau sekadar menikmati suasana Sungai Martapura."
+    },
+    {
+      "id": "wrld_27942143-4ede-43e6-8ab3-24915600df51",
+      "name": "Nusantara Street",
+      "author": "~Nekohime~",
+      "category": "Hangout",
+      "platforms": "PC / Android",
+      "capacity": "80 Pemain",
+      "status": "ONLINE",
+      "description": "Selamat datang di Nusantara Yokocho, gang kecil bergaya Jepang tapi berjiwa Indonesia. Lampu neon, aroma makanan, dan tawa nyampur jadi satu kayak malam yang gak pengen cepet berakhir. 「Ribut? Nggak juga itu cuma suara orang-orang yang lagi ngerasa hidup. 」"
+    },
+    {
+      "id": "wrld_2ad1b711-4a25-4a1f-9254-83e1cc934040",
+      "name": "Desa Way Mulya (Night)",
+      "author": "Fuad_ADV",
+      "category": "Hangout",
+      "platforms": "PC / Android",
+      "capacity": "80 Pemain",
+      "status": "Online",
+      "description": "Explore a beautiful and expansive rural landscape. From traditional rice paddies to dense forests and picturesque lakeshores, every corner of this map is designed for peace and tranquility. Climb a hill for panoramic views or relax by the river."
+    },
+    {
+      "id": "wrld_0919b3a3-220c-4d67-8cb5-0796d7727afe",
+      "name": "EMPANG Malam Mancing | Night Fishing [INDONESIA]",
+      "author": "Kenda",
+      "category": "Chill / Mini Game",
+      "platforms": "PC / Android",
+      "capacity": "64 Pemain",
+      "status": "BARU",
+      "description": "No Pay-to-Win! Nikmati pengalaman baru dalam memancing di malam hari, berkumpul bersama teman, atau sekadar bersantai sambil nonton bareng."
+    },
+    {
+      "id": "wrld_408de669-2d5c-49dc-a528-ce6a04120302",
+      "name": "Kampung Senja",
+      "author": "Rishua",
+      "category": "Hangout/ Chill",
+      "platforms": "PC",
+      "capacity": "32 Pemain",
+      "status": "BARU",
+      "description": "Kampung Jawa waktu senja. Ngopi di joglo, mancing, adu layangan, keliling naik onthel atau becak, lalu naik ke candi. Malam dan hujan bisa kamu nyalakan sendiri. A Javanese village at dusk, with an English menu. Denah oleh Ozhy, world oleh Rishua."
     },
     {
       "id": "wrld_4c3022aa-2247-4655-924a-fec5f1ada714",
