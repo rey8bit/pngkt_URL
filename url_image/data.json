@@ -56,7 +56,7 @@
     "type": "billboard",
     "location": "Pom Bensin",
     "slots": [
-      null
+      { "tenant": "Balmung", "rentalStartDate": "2027-01-01", "rentalDuration": "event" }
     ]
   },
   {
